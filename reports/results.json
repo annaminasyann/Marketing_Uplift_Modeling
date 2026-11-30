@@ -1,0 +1,30 @@
+{
+  "n_customers": 60000,
+  "split_sizes": [
+    30000,
+    12000,
+    18000
+  ],
+  "observed_ate_test": 0.04716047932928388,
+  "true_ate_test": 0.0517675550776424,
+  "segment_shares": {
+    "lost_cause": 0.3833,
+    "persuadable": 0.2721,
+    "sure_thing": 0.2238,
+    "sleeping_dog": 0.1207
+  },
+  "best_model": "t_learner",
+  "recommended_budget": 0.4,
+  "fit_seconds": {
+    "response_model": 0.24,
+    "s_learner": 0.37,
+    "t_learner": 0.43,
+    "x_learner": 1.19,
+    "dr_learner": 1.32
+  },
+  "economics": {
+    "margin": 0.4,
+    "discount": 0.1,
+    "contact_cost": 0.5
+  }
+}
